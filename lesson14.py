@@ -1,0 +1,6 @@
+num1 = int(input("First number:"))
+num2 = int(input("Second number:"))
+print("Sum=",num1 + num2)
+print("subtract=",num1 - num2)
+print("divide=",num1/num2)
+print("square=",num1*num2)
